@@ -55,5 +55,25 @@ O operador ternário é representado pelos símbolos ?: utilizados na seguinte e
 <Expressão Condicional> **?** <Caso condição seja true> |
  **:** <Caso condição seja false>
 
+* Relacionais
+
+Os operadores relacionais avaliam a relação entre duas variáveis ou expressões. Neste caso, mais precisamente, definem se o operando à esquerda é igual, diferente, menor, menor ou igual, maior ou maior ou igual ao da diereita, retornando um valor booleano como resultado.
+
+* == - igualdade
+* != diferente
+* > maior ou igual;
+* >= maior ou igual;
+* < menor;
+* <= menor ou igual;
+
+* Operadores lógicos
+
+Representam o recurso que nos permite criar expressões lógicas maiores a partir da junção de duas ou mais expressões.
+
+&& Operador lógico "E";
+|| Operador lógico "OU";
+
+
+
 
 
